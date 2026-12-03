@@ -100,7 +100,7 @@ def root(b,w,k,sd,q,g):
  if len(mv)==1:return mv[0]
  sc={m:0 for m in mv};best=mv[0]
  for d in range(1,33):
-  LM[0]=0 if d==1 else 20000;bb=best;AB=-M-1
+  LM[0]=0 if d==1 else 14000;bb=best;AB=-M-1
   try:
    for m in mv:
     nb,nw,nk=ap(b,w,k,sd,m)
